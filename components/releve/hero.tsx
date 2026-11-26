@@ -13,7 +13,6 @@ export function Hero() {
         <h1>{t('titre')}</h1>
         <p className="poste">
           <strong>{t('poste')}</strong>
-          <span>{t('dispo')}</span>
           <span>{t('lieu')}</span>
           <span>{t('contrat')}</span>
         </p>

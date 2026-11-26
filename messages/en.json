@@ -167,7 +167,6 @@
       "statut": "running this morning",
       "titre": "I automate repetitive work, with a human still in charge.",
       "poste": "Process automation & AI integration",
-      "dispo": "Available now",
       "lieu": "Paris region",
       "contrat": "Permanent or fixed-term",
       "chapo": "I start on the ground: I watch how the team works, spot what costs hours, then set up the automation and AI that take it over. These systems already run, for small businesses and every day.",
@@ -302,7 +301,7 @@
     },
     "contact": {
       "titre": "Get in touch",
-      "chapo": "Available now for a permanent, fixed-term or temp role in Paris and the Paris region. Interviews any time, on site or by video.",
+      "chapo": "Permanent, fixed-term or temp roles in Paris and the Paris region. Interviews on site or by video.",
       "mail": "Send an email",
       "linkedin": "LinkedIn",
       "github": "GitHub",
@@ -371,8 +370,8 @@
       "code": "Source code ↗"
     },
     "meta": {
-      "accueilTitre": "Killian Abboud | Available now, Paris region",
-      "accueilDescription": "Software development graduate with front-desk, service and office experience: available now for permanent, fixed-term or temp roles, interviews any time.",
+      "accueilTitre": "Killian Abboud | Software, front desk and service, Paris",
+      "accueilDescription": "Software development graduate (2026), several summers at an insurance agency front desk and two restaurant seasons: background, projects and a resume for each field.",
       "automatisationTitre": "Process automation & AI integration | Killian Abboud",
       "automatisationDescription": "Automations and AI assistants already running, for small businesses and every day, with a human still in charge."
     },
@@ -389,24 +388,23 @@
       "tel": "phone"
     },
     "accueil": {
-      "statut": "available now",
+      "statut": "career record · 2026",
       "titre": "Killian Abboud",
       "poste": "Bachelor in software development, graduated 2026",
-      "dispo": "Available now",
       "lieu": "Rueil-Malmaison · Paris",
       "contrat": "Permanent, fixed-term or temp",
       "chapo": "I have run the front desk and phones of an insurance agency, waited tables at rush hour, done the bookkeeping entry of a small company and founded my own automation business. Each path has its own page, with the details and its resume.",
       "fiche": {
-        "titre": "availability sheet",
-        "etat": "available",
+        "titre": "practical details",
+        "etat": "up to date",
         "lignes": [
           [
-            "start",
-            "today"
+            "availability",
+            "immediate"
           ],
           [
             "interview",
-            "any time, on site or by video"
+            "on site or by video"
           ],
           [
             "based in",
@@ -499,12 +497,11 @@
     },
     "service": {
       "metaTitre": "Hospitality & service | Killian Abboud",
-      "metaDescription": "Bellhop, valet, front desk, floor or bar: several summers at an agency front desk, two restaurant seasons, available now in Paris.",
+      "metaDescription": "Bellhop, valet, front desk, floor or bar: several summers at an insurance agency front desk and two restaurant seasons, in Paris and the Paris region.",
       "surtitre": "Hotels · restaurants",
       "titre": "Welcome, guide, serve",
       "chapo": "Several summers at the front desk and phones of an insurance agency, two seasons on the floor at Buffalo Grill: I am used to welcoming and serving guests, on quiet days and at rush hour. I want to join the team of a Paris hotel or restaurant.",
       "postes": "Bellhop · valet · doorman · front desk · waiter · bar back",
-      "dispo": "Available now",
       "contrat": "Permanent, fixed-term or temp",
       "chiffres": [
         {
@@ -583,16 +580,16 @@
         ]
       ],
       "fiche": {
-        "titre": "availability sheet",
-        "etat": "available",
+        "titre": "practical details",
+        "etat": "up to date",
         "lignes": [
           [
-            "start",
-            "today"
+            "availability",
+            "immediate"
           ],
           [
             "interview",
-            "any time, on site or by video"
+            "on site or by video"
           ],
           [
             "based in",
@@ -615,12 +612,11 @@
     },
     "admin": {
       "metaTitre": "Administration & public sector | Killian Abboud",
-      "metaDescription": "Public reception, case files, bookkeeping entry and digital tools: available now in Paris, permanent, fixed-term, public contract or temp.",
+      "metaDescription": "Public reception, case files, bookkeeping entry and digital tools, in Paris and the Paris region: permanent, fixed-term, public contract or temp.",
       "surtitre": "Administration · public sector · temp",
       "titre": "Files kept in order, people well received",
       "chapo": "Several summers of reception, phones and filing at an insurance agency, four summers of bookkeeping entry for a small company, a company I founded and run myself, and a Bachelor in software development: I am at ease with case files, figures and digital tools.",
       "postes": "Administrative officer · receptionist · social-security advisor · management assistant",
-      "dispo": "Available now",
       "contrat": "Permanent, fixed-term, public contract or temp",
       "chiffres": [
         {
@@ -699,16 +695,16 @@
         "lien": "What I built in automation and AI"
       },
       "fiche": {
-        "titre": "availability sheet",
-        "etat": "available",
+        "titre": "practical details",
+        "etat": "up to date",
         "lignes": [
           [
-            "start",
-            "today"
+            "availability",
+            "immediate"
           ],
           [
             "interview",
-            "any time, on site or by video"
+            "on site or by video"
           ],
           [
             "based in",

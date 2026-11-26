@@ -167,7 +167,6 @@
       "statut": "en service ce matin",
       "titre": "J'automatise les tâches répétitives, avec un humain qui garde la main.",
       "poste": "Automatisation des process & intégration de l'IA",
-      "dispo": "Disponible immédiatement",
       "lieu": "Île-de-France",
       "contrat": "CDI ou CDD",
       "chapo": "Je pars du terrain : j'observe comment l'équipe travaille, je repère ce qui coûte des heures, puis je mets en place l'automatisation et l'IA qui s'en chargent. Ces systèmes tournent déjà, chez des PME et au quotidien.",
@@ -302,7 +301,7 @@
     },
     "contact": {
       "titre": "Me contacter",
-      "chapo": "Disponible immédiatement, en CDI, CDD ou intérim, à Paris et en Île-de-France. Entretien possible à tout moment, sur place ou en visio.",
+      "chapo": "En CDI, CDD ou intérim, à Paris et en Île-de-France. Entretien sur place ou en visio.",
       "mail": "Écrire un mail",
       "linkedin": "LinkedIn",
       "github": "GitHub",
@@ -371,8 +370,8 @@
       "code": "Code source ↗"
     },
     "meta": {
-      "accueilTitre": "Killian Abboud | Disponible immédiatement, Paris et Île-de-France",
-      "accueilDescription": "Bachelor développeur informatique, accueil, service et administration : disponible immédiatement en CDI, CDD ou intérim, entretien à tout moment.",
+      "accueilTitre": "Killian Abboud | Développement, accueil et service, Paris",
+      "accueilDescription": "Bachelor développeur informatique (2026), plusieurs étés d'accueil en agence d'assurance et deux saisons de salle : parcours, projets et CV par métier.",
       "automatisationTitre": "Automatisation des process & intégration de l'IA | Killian Abboud",
       "automatisationDescription": "Des automatisations et des assistants IA qui tournent déjà, chez des PME et au quotidien, avec un humain qui garde la main."
     },
@@ -389,24 +388,23 @@
       "tel": "tél."
     },
     "accueil": {
-      "statut": "disponible immédiatement",
+      "statut": "relevé de parcours · 2026",
       "titre": "Killian Abboud",
       "poste": "Bachelor développeur informatique, diplômé en 2026",
-      "dispo": "Disponible immédiatement",
       "lieu": "Rueil-Malmaison · Paris",
       "contrat": "CDI, CDD ou intérim",
       "chapo": "J'ai tenu l'accueil et le standard d'une agence d'assurance, servi en salle aux heures de pointe, saisi la comptabilité d'une PME et créé ma propre société d'automatisation. Chaque parcours a sa page, avec son détail et son CV.",
       "fiche": {
-        "titre": "fiche de disponibilité",
-        "etat": "disponible",
+        "titre": "fiche pratique",
+        "etat": "à jour",
         "lignes": [
           [
-            "début",
-            "dès aujourd'hui"
+            "disponibilité",
+            "immédiate"
           ],
           [
             "entretien",
-            "à tout moment, sur place ou en visio"
+            "sur place ou en visio"
           ],
           [
             "lieu",
@@ -499,12 +497,11 @@
     },
     "service": {
       "metaTitre": "Accueil & service, hôtellerie et restauration | Killian Abboud",
-      "metaDescription": "Bagagiste, voiturier, accueil, salle ou bar : plusieurs étés d'accueil en agence, deux saisons de salle, disponible immédiatement à Paris.",
+      "metaDescription": "Bagagiste, voiturier, accueil, salle ou bar : plusieurs étés d'accueil en agence d'assurance et deux saisons de salle, à Paris et en Île-de-France.",
       "surtitre": "Hôtellerie · restauration",
       "titre": "Accueillir, orienter, servir",
       "chapo": "Plusieurs étés à l'accueil et au standard d'une agence d'assurance, deux saisons de salle chez Buffalo Grill : j'ai l'habitude d'accueillir et de servir des clients, au calme comme dans le rush. Je veux rejoindre l'équipe d'un hôtel ou d'un restaurant parisien.",
       "postes": "Bagagiste · voiturier · chasseur · accueil · serveur · commis de bar",
-      "dispo": "Disponible immédiatement",
       "contrat": "CDI, CDD ou intérim",
       "chiffres": [
         {
@@ -583,16 +580,16 @@
         ]
       ],
       "fiche": {
-        "titre": "fiche de disponibilité",
-        "etat": "disponible",
+        "titre": "fiche pratique",
+        "etat": "à jour",
         "lignes": [
           [
-            "début",
-            "dès aujourd'hui"
+            "disponibilité",
+            "immédiate"
           ],
           [
             "entretien",
-            "à tout moment, sur place ou en visio"
+            "sur place ou en visio"
           ],
           [
             "lieu",
@@ -615,12 +612,11 @@
     },
     "admin": {
       "metaTitre": "Administration & secteur public | Killian Abboud",
-      "metaDescription": "Accueil du public, gestion de dossiers, saisie comptable et outils numériques : disponible immédiatement à Paris, en CDI, CDD, contrat public ou intérim.",
+      "metaDescription": "Accueil du public, gestion de dossiers, saisie comptable et outils numériques, à Paris et en Île-de-France : CDI, CDD, contrat public ou intérim.",
       "surtitre": "Administration · secteur public · intérim",
       "titre": "Des dossiers tenus, un public bien reçu",
       "chapo": "Plusieurs étés d'accueil, de standard et de classement dans une agence d'assurance, quatre étés de saisie comptable dans une PME, une société créée et gérée moi-même, et un Bachelor de développeur informatique : je suis à l'aise avec les dossiers, les chiffres et les outils numériques.",
       "postes": "Gestionnaire administratif · agent d'accueil · conseiller en organisme social · assistant de gestion",
-      "dispo": "Disponible immédiatement",
       "contrat": "CDI, CDD, contrat public ou intérim",
       "chiffres": [
         {
@@ -699,16 +695,16 @@
         "lien": "Ce que j'ai construit en automatisation et IA"
       },
       "fiche": {
-        "titre": "fiche de disponibilité",
-        "etat": "disponible",
+        "titre": "fiche pratique",
+        "etat": "à jour",
         "lignes": [
           [
-            "début",
-            "dès aujourd'hui"
+            "disponibilité",
+            "immédiate"
           ],
           [
             "entretien",
-            "à tout moment, sur place ou en visio"
+            "sur place ou en visio"
           ],
           [
             "lieu",

@@ -21,7 +21,6 @@ export function EnteteMetier({ espace, cvs }: EnteteMetierProps) {
         <h1>{t('titre')}</h1>
         <p className="poste">
           <strong>{t('postes')}</strong>
-          <span>{t('dispo')}</span>
           <span>{t('contrat')}</span>
         </p>
         <p className="chapo">{t('chapo')}</p>

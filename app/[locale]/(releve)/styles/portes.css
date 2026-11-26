@@ -20,7 +20,6 @@
 .releve-site .fiche-dispo .ligne:last-child { border-bottom: 0; }
 .releve-site .fiche-dispo dd { margin: 0; color: var(--encre); }
 .releve-site .fiche-dispo .fiche-tel a { font-weight: 600; color: var(--section); text-decoration-color: color-mix(in srgb, var(--section) 40%, transparent); text-underline-offset: 0.2em; }
-.releve-site .fiche-dispo .ligne:first-child dd { color: var(--feu-vert); font-weight: 600; }
 
 /* Portes : une carte par métier, filet d'accent qui se trace, numéro à la couleur de la porte */
 .releve-site .portes { display: grid; gap: 1.2rem; }
@@ -62,7 +61,6 @@
 .releve-site [data-section] > .entete-metier { display: grid; gap: clamp(1.4rem, 3vw, 2.6rem); align-items: center; }
 .releve-site [data-section] > .entete-metier > * { max-width: none; }
 .releve-site .entete-metier-texte { display: flex; flex-direction: column; gap: clamp(0.6rem, 1.6vh, 1rem); }
-.releve-site .entete-metier .fiche-dispo .ligne:first-child dd { color: var(--feu-vert); }
 @media (min-width: 60em) {
   .releve-site [data-section] > .entete-metier { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); }
 }

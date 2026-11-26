@@ -4,9 +4,9 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://killian-abboud.vercel.app"),
-  title: "Killian Abboud | Disponible immédiatement, Paris et Île-de-France",
+  title: "Killian Abboud | Développement, accueil et service, Paris",
   description:
-    "Bachelor développeur informatique, accueil, service et administration : disponible immédiatement en CDI, CDD ou intérim, entretien à tout moment.",
+    "Bachelor développeur informatique (2026), plusieurs étés d'accueil en agence d'assurance et deux saisons de salle : parcours, projets et CV par métier.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
