@@ -158,13 +158,16 @@
       "menu": "Menu",
       "themeClair": "Switch to light theme",
       "themeSombre": "Switch to dark theme",
-      "projets": "Projects"
+      "projets": "Projects",
+      "auto": "Automation",
+      "service": "Hospitality",
+      "admin": "Administration"
     },
     "hero": {
       "statut": "running this morning",
       "titre": "I automate repetitive work, with a human still in charge.",
       "poste": "Process automation & AI integration",
-      "dispo": "Available from November 2026",
+      "dispo": "Available now",
       "lieu": "Paris region",
       "contrat": "Permanent or fixed-term",
       "chapo": "I start on the ground: I watch how the team works, spot what costs hours, then set up the automation and AI that take it over. These systems already run, for small businesses and every day.",
@@ -298,12 +301,13 @@
       "outils": "Everyday tools"
     },
     "contact": {
-      "titre": "Let's talk about your repetitive work",
-      "chapo": "I'm looking for a permanent or fixed-term role from November 2026, in the Paris region: automation, AI integration, operations.",
+      "titre": "Get in touch",
+      "chapo": "Available now for a permanent, fixed-term or temp role in Paris and the Paris region. Interviews any time, on site or by video.",
       "mail": "Send an email",
       "linkedin": "LinkedIn",
       "github": "GitHub",
-      "cv": "Download resume"
+      "cv": "Download resume",
+      "tel": "Call"
     },
     "aiguillage": {
       "texte": "During my Bachelor: engines in C++, Vulkan, Unity.",
@@ -365,6 +369,365 @@
         "perso": "Game projects on my own"
       },
       "code": "Source code ↗"
+    },
+    "meta": {
+      "accueilTitre": "Killian Abboud | Available now, Paris region",
+      "accueilDescription": "Software development graduate with front-desk, service and office experience: available now for permanent, fixed-term or temp roles, interviews any time.",
+      "automatisationTitre": "Process automation & AI integration | Killian Abboud",
+      "automatisationDescription": "Automations and AI assistants already running, for small businesses and every day, with a human still in charge."
+    },
+    "cv": {
+      "automatisation": "Automation resume",
+      "hotellerie": "Hospitality resume",
+      "restauration": "Restaurant resume",
+      "administration": "Administration resume",
+      "format": "PDF, in French"
+    },
+    "joindre": {
+      "appeler": "Call",
+      "ecrire": "Send an email",
+      "tel": "phone"
+    },
+    "accueil": {
+      "statut": "available now",
+      "titre": "Killian Abboud",
+      "poste": "Bachelor in software development, graduated 2026",
+      "dispo": "Available now",
+      "lieu": "Rueil-Malmaison · Paris",
+      "contrat": "Permanent, fixed-term or temp",
+      "chapo": "I have run the front desk and phones of an insurance agency, waited tables at rush hour, done the bookkeeping entry of a small company and founded my own automation business. Pick the page that matches the role: it goes straight to the point.",
+      "fiche": {
+        "titre": "availability sheet",
+        "etat": "available",
+        "lignes": [
+          [
+            "start",
+            "today"
+          ],
+          [
+            "interview",
+            "any time, on site or by video"
+          ],
+          [
+            "based in",
+            "Rueil-Malmaison (92), RER A"
+          ],
+          [
+            "contract",
+            "permanent, fixed-term, temp"
+          ],
+          [
+            "languages",
+            "French, English B2"
+          ],
+          [
+            "licence",
+            "B, own car"
+          ]
+        ]
+      },
+      "portes": {
+        "titre": "What brings you here",
+        "chapo": "Each page shows what matters for the role, with the matching resume.",
+        "voir": "See the page",
+        "preuves": "To go further",
+        "items": {
+          "service": {
+            "titre": "Hospitality & service",
+            "pour": "Hotels and restaurants: bellhop, valet, front desk, floor, bar."
+          },
+          "admin": {
+            "titre": "Administration & public sector",
+            "pour": "Public and social-security bodies, back office, public reception, temp office work."
+          },
+          "automatisation": {
+            "titre": "Automation & AI",
+            "pour": "Digital transformation, operations, tools and AI built into processes."
+          },
+          "projets": {
+            "titre": "Personal projects",
+            "pour": "The apps and automations I built on my own."
+          },
+          "ecole": {
+            "titre": "School & game dev",
+            "pour": "The Bachelor: C++ and Vulkan engines, Unity games."
+          }
+        }
+      },
+      "parcours": {
+        "titre": "Background",
+        "lignes": [
+          [
+            "2025 – today",
+            "Founder, DataDawn",
+            "Process automation company for small businesses: client meetings, quotes, rollout, invoicing."
+          ],
+          [
+            "2026",
+            "Bachelor in software development",
+            "Gaming Campus (G.Tech), Lyon."
+          ],
+          [
+            "2022 – 2024 · summers",
+            "Office clerk, AXA agency (Vaujours)",
+            "Client reception, phones, appointments, email triage, client files."
+          ],
+          [
+            "2023 and 2024 · seasons",
+            "Waiter, Buffalo Grill (77)",
+            "Seating guests, serving up to 45 covers alone, helping at the bar."
+          ],
+          [
+            "2019 – 2022 · summers",
+            "Bookkeeping assistant, SARL BMCA (Pontault-Combault)",
+            "Bank statements and purchase/sales invoices entry."
+          ],
+          [
+            "April 2020",
+            "Internship with a caterer",
+            "Two weeks of cold and hot preparation in the kitchen."
+          ],
+          [
+            "2023",
+            "French baccalaureate",
+            "Maths and computer science, Camille Claudel high school (Pontault-Combault)."
+          ]
+        ],
+        "complementTitre": "Languages",
+        "complement": "French native · English good level (B2) · Spanish basics · driving licence B"
+      }
+    },
+    "service": {
+      "metaTitre": "Hospitality & service | Killian Abboud",
+      "metaDescription": "Bellhop, valet, front desk, floor or bar: three summers at an agency front desk, two restaurant seasons, available now in Paris.",
+      "surtitre": "Hotels · restaurants",
+      "titre": "Welcome, guide, serve",
+      "chapo": "Three summers at the front desk and phones of an insurance agency, two seasons on the floor at Buffalo Grill: I am used to welcoming and serving guests, on quiet days and at rush hour. I want to join the team of a Paris hotel or restaurant.",
+      "postes": "Bellhop · valet · doorman · front desk · waiter · bar back",
+      "dispo": "Available now",
+      "contrat": "Permanent, fixed-term or temp",
+      "chiffres": [
+        {
+          "chiffre": "45",
+          "texte": "covers served alone in one service"
+        },
+        {
+          "chiffre": "2",
+          "texte": "restaurant seasons, 2023 and 2024"
+        },
+        {
+          "chiffre": "3",
+          "texte": "summers at an agency front desk"
+        },
+        {
+          "chiffre": "B2",
+          "texte": "English, at ease with international guests"
+        }
+      ],
+      "experiencesTitre": "Experience",
+      "experiences": [
+        [
+          "2023 and 2024 · seasons",
+          "Waiter",
+          "Buffalo Grill (77)",
+          [
+            "Greeting and seating guests, managing the wait at peak hours.",
+            "Taking orders, advising on the menu, serving and taking payment at the table, up to 45 covers alone.",
+            "Helping at the bar: preparing and sending drinks during service.",
+            "Runner or dishwashing as needed; setting up and resetting the room."
+          ]
+        ],
+        [
+          "2022 – 2024 · summers",
+          "Office clerk",
+          "AXA agency, Vaujours (93)",
+          [
+            "Welcoming the agency's clients and answering the phone.",
+            "Appointments, email triage, client files."
+          ]
+        ],
+        [
+          "April 2020 · 2 weeks",
+          "Kitchen internship",
+          "With a caterer",
+          [
+            "Cold and hot preparation, learning the pace of a kitchen."
+          ]
+        ]
+      ],
+      "atoutsTitre": "What I bring",
+      "atouts": [
+        [
+          "Welcome",
+          "Clear speech, neat appearance, a smile even when it is packed."
+        ],
+        [
+          "Rush",
+          "I keep the pace when the room is full: 45 covers alone in one service."
+        ],
+        [
+          "Team spirit",
+          "Floor, bar, runner or dishes: I go where the team needs me."
+        ],
+        [
+          "Payments",
+          "Payment at the table, till handling, care with the accounts."
+        ],
+        [
+          "Licence B",
+          "Useful for a valet role or shuttles."
+        ],
+        [
+          "Goal",
+          "Learn the codes of luxury hospitality and the bar trade."
+        ]
+      ],
+      "fiche": {
+        "titre": "availability sheet",
+        "etat": "available",
+        "lignes": [
+          [
+            "start",
+            "today"
+          ],
+          [
+            "interview",
+            "any time, on site or by video"
+          ],
+          [
+            "based in",
+            "Rueil-Malmaison (92), RER A"
+          ],
+          [
+            "languages",
+            "French, English B2, basic Spanish"
+          ],
+          [
+            "licence",
+            "B, own car"
+          ],
+          [
+            "contract",
+            "permanent, fixed-term, temp"
+          ]
+        ]
+      }
+    },
+    "admin": {
+      "metaTitre": "Administration & public sector | Killian Abboud",
+      "metaDescription": "Public reception, case files, bookkeeping entry and digital tools: available now in Paris, permanent, fixed-term, public contract or temp.",
+      "surtitre": "Administration · public sector · temp",
+      "titre": "Files kept in order, people well received",
+      "chapo": "Three summers of reception, phones and filing at an insurance agency, four summers of bookkeeping entry for a small company, a company I founded and run myself, and a Bachelor in software development: I am at ease with case files, figures and digital tools.",
+      "postes": "Administrative officer · receptionist · social-security advisor · management assistant",
+      "dispo": "Available now",
+      "contrat": "Permanent, fixed-term, public contract or temp",
+      "chiffres": [
+        {
+          "chiffre": "4",
+          "texte": "summers of bookkeeping entry, 2019 to 2022"
+        },
+        {
+          "chiffre": "3",
+          "texte": "summers of reception, phones and filing"
+        },
+        {
+          "chiffre": "Bac+3",
+          "texte": "Bachelor in software development, 2026"
+        },
+        {
+          "chiffre": "1",
+          "texte": "company founded and run: quotes, invoices, GDPR"
+        }
+      ],
+      "experiencesTitre": "Experience",
+      "experiences": [
+        [
+          "2025 – today",
+          "Founder and manager",
+          "DataDawn (SARL)",
+          [
+            "Setting up the company, quotes, electronic invoicing.",
+            "GDPR processing agreements and data-access logging.",
+            "Meetings with small-business owners, writing specifications."
+          ]
+        ],
+        [
+          "2022 – 2024 · summers",
+          "Office clerk",
+          "AXA agency, Vaujours (93)",
+          [
+            "Client reception and phones.",
+            "Appointments, email triage and routing, client files.",
+            "Agency website updates, IT and network upkeep."
+          ]
+        ],
+        [
+          "2019 – 2022 · summers",
+          "Bookkeeping assistant",
+          "SARL BMCA, Pontault-Combault (77)",
+          [
+            "Bank statements and purchase/sales invoices entry in the Charlie software."
+          ]
+        ]
+      ],
+      "atoutsTitre": "What I bring",
+      "atouts": [
+        [
+          "Rigour",
+          "Bookkeeping, client files, appointments: used to checked work."
+        ],
+        [
+          "Public reception",
+          "Phones, front desk, guidance: explaining clearly and staying calm."
+        ],
+        [
+          "Digital tools",
+          "Office and Google Workspace every day; a business software is quick to learn after a computing degree."
+        ],
+        [
+          "Confidentiality",
+          "Client files and personal data: used to GDPR and discretion."
+        ],
+        [
+          "Organisation",
+          "Running a company alone: quotes, invoices, deadlines."
+        ]
+      ],
+      "numerique": {
+        "texte": "A digital transformation role?",
+        "lien": "What I built in automation and AI"
+      },
+      "fiche": {
+        "titre": "availability sheet",
+        "etat": "available",
+        "lignes": [
+          [
+            "start",
+            "today"
+          ],
+          [
+            "interview",
+            "any time, on site or by video"
+          ],
+          [
+            "based in",
+            "Rueil-Malmaison (92), RER A"
+          ],
+          [
+            "contract",
+            "permanent, fixed-term, public, temp"
+          ],
+          [
+            "tools",
+            "Word, Excel, Google Workspace"
+          ],
+          [
+            "licence",
+            "B, own car"
+          ]
+        ]
+      }
     }
   }
 }

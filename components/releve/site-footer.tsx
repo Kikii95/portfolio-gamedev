@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
-import { chemin, LIENS } from '@/lib/releve/chemin';
+import { chemin, LIENS, MAIL, TELEPHONE } from '@/lib/releve/chemin';
+import { LienCv } from './lien-cv';
 
 export function SiteFooter() {
   const t = useTranslations('releve');
@@ -13,15 +14,17 @@ export function SiteFooter() {
           <h2>{t('contact.titre')}</h2>
           <p className="chapo">{t('contact.chapo')}</p>
           <div className="pied-actions">
-            <a className="bouton plein" href={LIENS.mail}>
+            <a className="bouton plein" href={LIENS.tel}>
+              {t('contact.tel')}
+            </a>
+            <a className="bouton trait" href={LIENS.mail}>
               {t('contact.mail')}
             </a>
-            <a className="bouton trait" href={LIENS.cv}>
-              {t('contact.cv')}
-            </a>
+            <LienCv accueil={chemin(locale)} label={t('contact.cv')} className="bouton trait" />
           </div>
           <p className="pied-liens mono">
-            <a href={LIENS.mail}>killian.abboud@gmail.com</a>
+            <a href={LIENS.tel}>{TELEPHONE}</a>
+            <a href={LIENS.mail}>{MAIL}</a>
             <a href={LIENS.linkedin} target="_blank" rel="noopener noreferrer">{t('contact.linkedin')}</a>
             <a href={LIENS.github} target="_blank" rel="noopener noreferrer">{t('contact.github')}</a>
           </p>

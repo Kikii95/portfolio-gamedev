@@ -1,24 +1,42 @@
 /* Accent de section : encre de structure (surtitres, filets, liens, rubrique active), jamais un état */
-.releve-site { --porte-auto: var(--feu-vert); --porte-perso: #7C2CF0; --porte-perso-fond: #F1E8FF; --porte-ecole: #C8143C; --porte-ecole-fond: #FBE6EA; --section: var(--porte-auto); --section-fond: var(--feu-vert-fond); }
+.releve-site {
+  --porte-auto: var(--feu-vert); --porte-auto-fond: var(--feu-vert-fond);
+  --porte-perso: #7C2CF0; --porte-perso-fond: #F1E8FF;
+  --porte-ecole: #C8143C; --porte-ecole-fond: #FBE6EA;
+  --porte-service: #0B7285; --porte-service-fond: #DDF2F4;
+  --porte-admin: #3346D3; --porte-admin-fond: #E6E9FC;
+  --section: var(--porte-auto); --section-fond: var(--porte-auto-fond);
+}
 .releve-site:has([data-section="perso"]) { --section: var(--porte-perso); --section-fond: var(--porte-perso-fond); }
 .releve-site:has([data-section="ecole"]) { --section: var(--porte-ecole); --section-fond: var(--porte-ecole-fond); }
+.releve-site:has([data-section="service"]) { --section: var(--porte-service); --section-fond: var(--porte-service-fond); }
+.releve-site:has([data-section="admin"]) { --section: var(--porte-admin); --section-fond: var(--porte-admin-fond); }
 
 @media (prefers-color-scheme: dark) {
-  html:not([data-releve="clair"]) .releve-site { --porte-perso: #B47CFF; --porte-perso-fond: #2C1856; --porte-ecole: #FF5C7A; --porte-ecole-fond: #3D1720; }
+  html:not([data-releve="clair"]) .releve-site { --porte-perso: #B47CFF; --porte-perso-fond: #2C1856; --porte-ecole: #FF5C7A; --porte-ecole-fond: #3D1720; --porte-service: #3BC9DB; --porte-service-fond: #0F3036; --porte-admin: #8C9BFF; --porte-admin-fond: #1D2350; }
 }
-html[data-releve="sombre"] .releve-site { --porte-perso: #B47CFF; --porte-perso-fond: #2C1856; --porte-ecole: #FF5C7A; --porte-ecole-fond: #3D1720; }
+html[data-releve="sombre"] .releve-site { --porte-perso: #B47CFF; --porte-perso-fond: #2C1856; --porte-ecole: #FF5C7A; --porte-ecole-fond: #3D1720; --porte-service: #3BC9DB; --porte-service-fond: #0F3036; --porte-admin: #8C9BFF; --porte-admin-fond: #1D2350; }
 
-/* Les portes se reconnaissent dans la navigation, de n'importe quelle page */
-.releve-site .entete .nav-perso, .releve-site .entete .nav-ecole { display: inline-flex; align-items: center; gap: 0.45em; }
-.releve-site .entete .nav-perso::before, .releve-site .entete .nav-ecole::before { content: ""; inline-size: 0.5em; block-size: 0.5em; border-radius: 50%; background: var(--porte-perso); box-shadow: 0 0 0.5em color-mix(in srgb, var(--porte-perso) 60%, transparent); }
-.releve-site .entete .nav-ecole::before { background: var(--porte-ecole); box-shadow: 0 0 0.5em color-mix(in srgb, var(--porte-ecole) 60%, transparent); }
-.releve-site .entete .nav-perso:hover { color: var(--porte-perso); }
-.releve-site .entete .nav-ecole:hover { color: var(--porte-ecole); }
+/* Les portes se reconnaissent dans la navigation, de n'importe quelle page : une pastille à leur couleur */
+.releve-site .nav-service { --porte: var(--porte-service); }
+.releve-site .nav-admin { --porte: var(--porte-admin); }
+.releve-site .nav-auto { --porte: var(--porte-auto); }
+.releve-site .nav-perso { --porte: var(--porte-perso); }
+.releve-site .nav-ecole { --porte: var(--porte-ecole); }
+.releve-site .entete .nav-porte { display: inline-flex; align-items: center; gap: 0.45em; }
+.releve-site .entete .nav-porte::before { content: ""; flex: none; inline-size: 0.5em; block-size: 0.5em; border-radius: 50%; background: var(--porte); box-shadow: 0 0 0.5em color-mix(in srgb, var(--porte) 60%, transparent); }
+.releve-site .entete .nav-porte:hover { color: var(--porte); }
 .releve-site:has([data-section]) ::selection { background: var(--section-fond); }
 .releve-site:has([data-section="perso"]) .entete .nav-perso,
-.releve-site:has([data-section="ecole"]) .entete .nav-ecole { color: var(--section); }
+.releve-site:has([data-section="ecole"]) .entete .nav-ecole,
+.releve-site:has([data-section="service"]) .entete .nav-service,
+.releve-site:has([data-section="admin"]) .entete .nav-admin,
+.releve-site:has(.page-automatisation) .entete .nav-auto { color: var(--porte); }
 .releve-site:has([data-section="perso"]) .menu .nav-perso,
-.releve-site:has([data-section="ecole"]) .menu .nav-ecole { color: var(--section); text-decoration: underline 2px; text-underline-offset: 0.35em; }
+.releve-site:has([data-section="ecole"]) .menu .nav-ecole,
+.releve-site:has([data-section="service"]) .menu .nav-service,
+.releve-site:has([data-section="admin"]) .menu .nav-admin,
+.releve-site:has(.page-automatisation) .menu .nav-auto { text-decoration: underline 2px; text-underline-offset: 0.35em; }
 
 /* Signature des pages de section : bandeau d'en-tête, familles numérotées, filet qui se trace */
 .releve-site [data-section] .surtitre { color: var(--section); display: inline-flex; align-items: center; gap: 0.6em; }

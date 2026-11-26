@@ -2,11 +2,18 @@ import { useTranslations } from 'next-intl';
 
 type LigneParcours = [periode: string, poste: string, detail: string];
 
-const OUTILS = ['n8n', 'API REST', 'Webhooks', 'Claude', 'Mistral', 'ChatGPT', 'Google Workspace', 'Pack Office', 'Stripe', 'Salesforce', 'PostgreSQL', 'Python', 'TypeScript', 'Next.js', 'Claude Code', 'MCP', 'Git', 'Docker'];
+const OUTILS_AUTOMATISATION = ['n8n', 'API REST', 'Webhooks', 'Claude', 'Mistral', 'ChatGPT', 'Google Workspace', 'Pack Office', 'Stripe', 'PostgreSQL', 'Python', 'TypeScript', 'Next.js', 'Claude Code', 'MCP', 'Git', 'Docker'];
 
-export function Parcours() {
-  const t = useTranslations('releve.parcours');
+interface ParcoursProps {
+  espace?: string;
+  outils?: readonly string[];
+}
+
+// Parcours daté ; la ligne de pied liste les outils (automatisation) ou un complément (langues, permis).
+export function Parcours({ espace = 'releve.parcours', outils = OUTILS_AUTOMATISATION }: ParcoursProps) {
+  const t = useTranslations(espace);
   const lignes = t.raw('lignes') as LigneParcours[];
+  const complement = t.has('complement');
 
   return (
     <section className="parcours cadre" id="parcours" aria-labelledby="titre-parcours">
@@ -23,7 +30,8 @@ export function Parcours() {
         ))}
       </ol>
       <p className="outils">
-        <span className="mono">{t('outils')}</span> {OUTILS.join(' · ')}
+        <span className="mono">{complement ? t('complementTitre') : t('outils')}</span>{' '}
+        {complement ? t('complement') : outils.join(' · ')}
       </p>
     </section>
   );

@@ -158,13 +158,16 @@
       "menu": "Menu",
       "themeClair": "Passer en thème clair",
       "themeSombre": "Passer en thème sombre",
-      "projets": "Projets"
+      "projets": "Projets",
+      "auto": "Automatisation",
+      "service": "Accueil & service",
+      "admin": "Administration"
     },
     "hero": {
       "statut": "en service ce matin",
       "titre": "J'automatise les tâches répétitives, avec un humain qui garde la main.",
       "poste": "Automatisation des process & intégration de l'IA",
-      "dispo": "Disponible en novembre 2026",
+      "dispo": "Disponible immédiatement",
       "lieu": "Île-de-France",
       "contrat": "CDI ou CDD",
       "chapo": "Je pars du terrain : j'observe comment l'équipe travaille, je repère ce qui coûte des heures, puis je mets en place l'automatisation et l'IA qui s'en chargent. Ces systèmes tournent déjà, chez des PME et au quotidien.",
@@ -298,12 +301,13 @@
       "outils": "Outils du quotidien"
     },
     "contact": {
-      "titre": "Parlons de vos tâches répétitives",
-      "chapo": "Je cherche un poste en CDI ou CDD à partir de novembre 2026, en Île-de-France : automatisation, intégration de l'IA, opérations.",
+      "titre": "Me contacter",
+      "chapo": "Disponible immédiatement, en CDI, CDD ou intérim, à Paris et en Île-de-France. Entretien possible à tout moment, sur place ou en visio.",
       "mail": "Écrire un mail",
       "linkedin": "LinkedIn",
       "github": "GitHub",
-      "cv": "Télécharger le CV"
+      "cv": "Télécharger le CV",
+      "tel": "Appeler"
     },
     "aiguillage": {
       "texte": "Pendant mon Bachelor : moteurs en C++, Vulkan, Unity.",
@@ -365,6 +369,365 @@
         "perso": "Jeu vidéo, en perso"
       },
       "code": "Code source ↗"
+    },
+    "meta": {
+      "accueilTitre": "Killian Abboud | Disponible immédiatement, Paris et Île-de-France",
+      "accueilDescription": "Bachelor développeur informatique, accueil, service et administration : disponible immédiatement en CDI, CDD ou intérim, entretien à tout moment.",
+      "automatisationTitre": "Automatisation des process & intégration de l'IA | Killian Abboud",
+      "automatisationDescription": "Des automatisations et des assistants IA qui tournent déjà, chez des PME et au quotidien, avec un humain qui garde la main."
+    },
+    "cv": {
+      "automatisation": "CV automatisation",
+      "hotellerie": "CV hôtellerie",
+      "restauration": "CV restauration",
+      "administration": "CV administration",
+      "format": "PDF"
+    },
+    "joindre": {
+      "appeler": "Appeler",
+      "ecrire": "Écrire un mail",
+      "tel": "tél."
+    },
+    "accueil": {
+      "statut": "disponible immédiatement",
+      "titre": "Killian Abboud",
+      "poste": "Bachelor développeur informatique, diplômé en 2026",
+      "dispo": "Disponible immédiatement",
+      "lieu": "Rueil-Malmaison · Paris",
+      "contrat": "CDI, CDD ou intérim",
+      "chapo": "J'ai tenu l'accueil et le standard d'une agence d'assurance, servi en salle aux heures de pointe, saisi la comptabilité d'une PME et créé ma propre société d'automatisation. Choisissez la page qui correspond au poste : elle va droit à l'essentiel.",
+      "fiche": {
+        "titre": "fiche de disponibilité",
+        "etat": "disponible",
+        "lignes": [
+          [
+            "début",
+            "dès aujourd'hui"
+          ],
+          [
+            "entretien",
+            "à tout moment, sur place ou en visio"
+          ],
+          [
+            "lieu",
+            "Rueil-Malmaison (92), RER A"
+          ],
+          [
+            "contrat",
+            "CDI, CDD, intérim"
+          ],
+          [
+            "langues",
+            "français, anglais B2"
+          ],
+          [
+            "permis",
+            "B, véhiculé"
+          ]
+        ]
+      },
+      "portes": {
+        "titre": "Selon ce qui vous amène",
+        "chapo": "Chaque page montre ce qui compte pour le poste, avec le CV qui va avec.",
+        "voir": "Voir la page",
+        "preuves": "Pour aller plus loin",
+        "items": {
+          "service": {
+            "titre": "Accueil & service",
+            "pour": "Hôtels et restaurants : bagagiste, voiturier, accueil, salle, bar."
+          },
+          "admin": {
+            "titre": "Administration & secteur public",
+            "pour": "Organismes publics et sociaux, back-office, accueil du public, intérim administratif."
+          },
+          "automatisation": {
+            "titre": "Automatisation & IA",
+            "pour": "Transformation numérique, opérations, outils et IA intégrés aux process."
+          },
+          "projets": {
+            "titre": "Projets perso",
+            "pour": "Les applications et automatisations construites seul."
+          },
+          "ecole": {
+            "titre": "École & gamedev",
+            "pour": "Le Bachelor : moteurs en C++, Vulkan, jeux sous Unity."
+          }
+        }
+      },
+      "parcours": {
+        "titre": "Parcours",
+        "lignes": [
+          [
+            "2025 – aujourd'hui",
+            "Fondateur de DataDawn",
+            "Société d'automatisation des process pour des TPE et PME : rendez-vous clients, devis, mise en service, facturation."
+          ],
+          [
+            "2026",
+            "Bachelor Développeur informatique",
+            "Gaming Campus (G.Tech), Lyon."
+          ],
+          [
+            "2022 – 2024 · étés",
+            "Employé de bureau, agence AXA (Vaujours)",
+            "Accueil des clients, standard, rendez-vous, tri des mails, classement des dossiers."
+          ],
+          [
+            "2023 et 2024 · saisons",
+            "Serveur, Buffalo Grill (77)",
+            "Accueil et placement, service jusqu'à 45 couverts seul, renforts au bar."
+          ],
+          [
+            "2019 – 2022 · étés",
+            "Aide-comptable, SARL BMCA (Pontault-Combault)",
+            "Saisie des relevés bancaires et des factures d'achat et de vente."
+          ],
+          [
+            "Avril 2020",
+            "Stage chez un traiteur",
+            "Deux semaines de préparations froides et chaudes en cuisine."
+          ],
+          [
+            "2023",
+            "Baccalauréat général",
+            "Spécialités mathématiques et NSI, lycée Camille Claudel (Pontault-Combault)."
+          ]
+        ],
+        "complementTitre": "Langues",
+        "complement": "Français langue maternelle · anglais bon niveau (B2) · espagnol scolaire · permis B"
+      }
+    },
+    "service": {
+      "metaTitre": "Accueil & service, hôtellerie et restauration | Killian Abboud",
+      "metaDescription": "Bagagiste, voiturier, accueil, salle ou bar : trois étés d'accueil en agence, deux saisons de salle, disponible immédiatement à Paris.",
+      "surtitre": "Hôtellerie · restauration",
+      "titre": "Accueillir, orienter, servir",
+      "chapo": "Trois étés à l'accueil et au standard d'une agence d'assurance, deux saisons de salle chez Buffalo Grill : j'ai l'habitude d'accueillir et de servir des clients, au calme comme dans le rush. Je veux rejoindre l'équipe d'un hôtel ou d'un restaurant parisien.",
+      "postes": "Bagagiste · voiturier · chasseur · accueil · serveur · commis de bar",
+      "dispo": "Disponible immédiatement",
+      "contrat": "CDI, CDD ou intérim",
+      "chiffres": [
+        {
+          "chiffre": "45",
+          "texte": "couverts servis seul sur un service"
+        },
+        {
+          "chiffre": "2",
+          "texte": "saisons de salle, en 2023 et 2024"
+        },
+        {
+          "chiffre": "3",
+          "texte": "étés d'accueil et de standard en agence"
+        },
+        {
+          "chiffre": "B2",
+          "texte": "en anglais, à l'aise avec une clientèle étrangère"
+        }
+      ],
+      "experiencesTitre": "Expérience",
+      "experiences": [
+        [
+          "2023 et 2024 · saisons",
+          "Serveur",
+          "Buffalo Grill (77)",
+          [
+            "Accueil et placement des clients, gestion de l'attente aux heures de pointe.",
+            "Prise de commande, conseil sur la carte, service et encaissement à table, jusqu'à 45 couverts seul.",
+            "Bar en renfort : préparation et envoi des boissons pendant le service.",
+            "Runner ou plonge selon les besoins ; mise en place et remise en état de la salle."
+          ]
+        ],
+        [
+          "2022 – 2024 · étés",
+          "Employé de bureau",
+          "Agence AXA, Vaujours (93)",
+          [
+            "Accueil des clients de l'agence et standard téléphonique.",
+            "Gestion des rendez-vous, tri des mails, classement des dossiers clients."
+          ]
+        ],
+        [
+          "Avril 2020 · 2 semaines",
+          "Stage en cuisine",
+          "Chez un traiteur",
+          [
+            "Préparations froides et chaudes, découverte du rythme d'une cuisine."
+          ]
+        ]
+      ],
+      "atoutsTitre": "Ce que j'apporte",
+      "atouts": [
+        [
+          "Accueil",
+          "Bonne élocution, présentation soignée, le sourire même quand c'est plein."
+        ],
+        [
+          "Rush",
+          "Je garde le rythme quand la salle est pleine : 45 couverts seul sur un service."
+        ],
+        [
+          "Esprit d'équipe",
+          "Salle, bar, runner ou plonge : je vais là où l'équipe a besoin de moi."
+        ],
+        [
+          "Encaissement",
+          "Encaissement à table, tenue de caisse, rigueur sur les comptes."
+        ],
+        [
+          "Permis B",
+          "Utile pour un poste de voiturier ou pour les navettes."
+        ],
+        [
+          "Objectif",
+          "Apprendre les codes de l'hôtellerie de luxe et le métier du bar."
+        ]
+      ],
+      "fiche": {
+        "titre": "fiche de disponibilité",
+        "etat": "disponible",
+        "lignes": [
+          [
+            "début",
+            "dès aujourd'hui"
+          ],
+          [
+            "entretien",
+            "à tout moment, sur place ou en visio"
+          ],
+          [
+            "lieu",
+            "Rueil-Malmaison (92), RER A"
+          ],
+          [
+            "langues",
+            "français, anglais B2, espagnol scolaire"
+          ],
+          [
+            "permis",
+            "B, véhiculé"
+          ],
+          [
+            "contrat",
+            "CDI, CDD, intérim"
+          ]
+        ]
+      }
+    },
+    "admin": {
+      "metaTitre": "Administration & secteur public | Killian Abboud",
+      "metaDescription": "Accueil du public, gestion de dossiers, saisie comptable et outils numériques : disponible immédiatement à Paris, en CDI, CDD, contrat public ou intérim.",
+      "surtitre": "Administration · secteur public · intérim",
+      "titre": "Des dossiers tenus, un public bien reçu",
+      "chapo": "Trois étés d'accueil, de standard et de classement dans une agence d'assurance, quatre étés de saisie comptable dans une PME, une société créée et gérée moi-même, et un Bachelor de développeur informatique : je suis à l'aise avec les dossiers, les chiffres et les outils numériques.",
+      "postes": "Gestionnaire administratif · agent d'accueil · conseiller en organisme social · assistant de gestion",
+      "dispo": "Disponible immédiatement",
+      "contrat": "CDI, CDD, contrat public ou intérim",
+      "chiffres": [
+        {
+          "chiffre": "4",
+          "texte": "étés de saisie comptable, de 2019 à 2022"
+        },
+        {
+          "chiffre": "3",
+          "texte": "étés d'accueil, de standard et de classement"
+        },
+        {
+          "chiffre": "Bac+3",
+          "texte": "Bachelor développeur informatique, 2026"
+        },
+        {
+          "chiffre": "1",
+          "texte": "société créée et gérée : devis, factures, RGPD"
+        }
+      ],
+      "experiencesTitre": "Expérience",
+      "experiences": [
+        [
+          "2025 – aujourd'hui",
+          "Fondateur et gérant",
+          "DataDawn (SARL)",
+          [
+            "Création de la société, devis, facturation électronique.",
+            "Contrats de sous-traitance RGPD et traçabilité des accès aux données.",
+            "Rendez-vous avec des dirigeants de TPE et PME, rédaction des cahiers des charges."
+          ]
+        ],
+        [
+          "2022 – 2024 · étés",
+          "Employé de bureau",
+          "Agence AXA, Vaujours (93)",
+          [
+            "Accueil des clients et standard téléphonique.",
+            "Gestion des rendez-vous, tri et dispatch des mails, classement des dossiers clients.",
+            "Mise à jour du site de l'agence, maintenance informatique et réseau."
+          ]
+        ],
+        [
+          "2019 – 2022 · étés",
+          "Aide-comptable",
+          "SARL BMCA, Pontault-Combault (77)",
+          [
+            "Saisie des relevés bancaires et des factures d'achat et de vente sur le logiciel Charlie."
+          ]
+        ]
+      ],
+      "atoutsTitre": "Ce que j'apporte",
+      "atouts": [
+        [
+          "Rigueur",
+          "Saisie comptable, dossiers clients, rendez-vous : l'habitude du travail vérifié."
+        ],
+        [
+          "Accueil du public",
+          "Standard, accueil en agence, orientation : expliquer clairement et garder son calme."
+        ],
+        [
+          "Outils numériques",
+          "Pack Office et Google Workspace au quotidien ; un logiciel métier se prend en main vite après un Bachelor d'informatique."
+        ],
+        [
+          "Confidentialité",
+          "Dossiers clients et données personnelles : l'habitude du RGPD et de la discrétion."
+        ],
+        [
+          "Organisation",
+          "Mener seul une société : devis, factures, échéances."
+        ]
+      ],
+      "numerique": {
+        "texte": "Un poste orienté transformation numérique ?",
+        "lien": "Ce que j'ai construit en automatisation et IA"
+      },
+      "fiche": {
+        "titre": "fiche de disponibilité",
+        "etat": "disponible",
+        "lignes": [
+          [
+            "début",
+            "dès aujourd'hui"
+          ],
+          [
+            "entretien",
+            "à tout moment, sur place ou en visio"
+          ],
+          [
+            "lieu",
+            "Rueil-Malmaison (92), RER A"
+          ],
+          [
+            "contrat",
+            "CDI, CDD, contractuel, intérim"
+          ],
+          [
+            "outils",
+            "Word, Excel, Google Workspace"
+          ],
+          [
+            "permis",
+            "B, véhiculé"
+          ]
+        ]
+      }
     }
   }
 }

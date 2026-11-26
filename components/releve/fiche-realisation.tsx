@@ -25,7 +25,7 @@ export function FicheRealisation({ realisation: r, suivante }: FicheProps) {
 
   return (
     <article className="fiche cadre">
-      <Link className="retour mono" href={`${chemin(locale)}#realisations`}>
+      <Link className="retour mono" href={`${chemin(locale, '/automatisation')}#realisations`}>
         ← {t('fiche.retour')}
       </Link>
       <header className="fiche-tete">

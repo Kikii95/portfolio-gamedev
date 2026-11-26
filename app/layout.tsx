@@ -26,9 +26,9 @@ const plexMono = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://killian-abboud.vercel.app"),
-  title: "Killian Abboud | Automatisation des process & intégration de l'IA",
+  title: "Killian Abboud | Disponible immédiatement, Paris et Île-de-France",
   description:
-    "Des automatisations et des assistants IA qui tournent déjà, chez des PME et au quotidien, avec un humain qui garde la main.",
+    "Bachelor développeur informatique, accueil, service et administration : disponible immédiatement en CDI, CDD ou intérim, entretien à tout moment.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
