@@ -395,7 +395,7 @@
       "dispo": "Available now",
       "lieu": "Rueil-Malmaison · Paris",
       "contrat": "Permanent, fixed-term or temp",
-      "chapo": "I have run the front desk and phones of an insurance agency, waited tables at rush hour, done the bookkeeping entry of a small company and founded my own automation business. Pick the page that matches the role: it goes straight to the point.",
+      "chapo": "I have run the front desk and phones of an insurance agency, waited tables at rush hour, done the bookkeeping entry of a small company and founded my own automation business. Each path has its own page, with the details and its resume.",
       "fiche": {
         "titre": "availability sheet",
         "etat": "available",
@@ -427,8 +427,8 @@
         ]
       },
       "portes": {
-        "titre": "What brings you here",
-        "chapo": "Each page shows what matters for the role, with the matching resume.",
+        "titre": "By field",
+        "chapo": "Each page gathers the experience relevant to that field and the matching resume.",
         "voir": "See the page",
         "preuves": "To go further",
         "items": {

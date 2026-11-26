@@ -395,7 +395,7 @@
       "dispo": "Disponible immédiatement",
       "lieu": "Rueil-Malmaison · Paris",
       "contrat": "CDI, CDD ou intérim",
-      "chapo": "J'ai tenu l'accueil et le standard d'une agence d'assurance, servi en salle aux heures de pointe, saisi la comptabilité d'une PME et créé ma propre société d'automatisation. Choisissez la page qui correspond au poste : elle va droit à l'essentiel.",
+      "chapo": "J'ai tenu l'accueil et le standard d'une agence d'assurance, servi en salle aux heures de pointe, saisi la comptabilité d'une PME et créé ma propre société d'automatisation. Chaque parcours a sa page, avec son détail et son CV.",
       "fiche": {
         "titre": "fiche de disponibilité",
         "etat": "disponible",
@@ -427,8 +427,8 @@
         ]
       },
       "portes": {
-        "titre": "Selon ce qui vous amène",
-        "chapo": "Chaque page montre ce qui compte pour le poste, avec le CV qui va avec.",
+        "titre": "Par métier",
+        "chapo": "Chaque page réunit l'expérience utile à ce métier et le CV correspondant.",
         "voir": "Voir la page",
         "preuves": "Pour aller plus loin",
         "items": {
