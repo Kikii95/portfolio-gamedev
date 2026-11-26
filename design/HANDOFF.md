@@ -6,7 +6,10 @@ Fidélité visée : haute sur tokens, polices et composants signature ; la mise 
 ## Routes
 | Route | Contenu |
 |---|---|
-| `/` (`/en`) | relevé : hero + journal, chiffres-preuves, réalisations, méthode, aussi construit, parcours, contact |
+| `/` (`/en`) | accueil neutre (26/11/2026) : nom, fiche de disponibilité, aiguillage vers les portes, portes avec leurs CV, parcours complet |
+| `/accueil-service` | hôtellerie et restauration (accent pétrole) : bandeau + fiche, chiffres, expériences, atouts, CV hôtellerie et restauration |
+| `/administration` | administration, secteur public, intérim (accent indigo) : même gabarit, CV administration, lien vers `/automatisation` |
+| `/automatisation` | relevé (ancien `/`) : hero + journal, chiffres-preuves, réalisations, méthode, aussi construit, parcours |
 | `/realisations/<slug>` | fiche d'intervention : tête + reçu, Demande / Intervention / Résultat, schéma de flux, fil complet, pièces, texte |
 | `/jeu`, `/jeu/projects/…` | atelier jeu vidéo d'origine (noir et rouge), inchangé ; anciennes URL redirigées |
 

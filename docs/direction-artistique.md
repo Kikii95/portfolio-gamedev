@@ -140,11 +140,15 @@ surtitres, filets tracés, numéros de famille, liens, rubrique active de l'en-t
 
 | Section | Rôle | Clair | Sombre |
 |---|---|---|---|
-| `/` Automatisation & IA | la page des candidatures | `#12804F` (feu vert) | `#45C487` |
+| `/automatisation` Automatisation & IA | candidatures tech (ancien `/`) | `#12804F` (feu vert) | `#45C487` |
+| `/accueil-service` Accueil & service | hôtellerie, restauration | `#0B7285` pétrole (5,2:1 sur papier) | `#3BC9DB` |
+| `/administration` Administration | secteur public, back-office, intérim | `#3346D3` indigo (6,6:1) | `#8C9BFF` |
 | `/projets` Projets perso | ce que j'ai construit hors école | `#5B3FB8` violet encre | `#A894F5` |
 | `/ecole` École & gamedev | Bachelor, moteurs, Unity | `#C8143C` carmin (rappel de l'atelier d'origine, plus rosé que la brique) | `#FF5C7A` |
 
-Activation : `data-section="perso|ecole"` sur le conteneur de la page, lu par `.releve-site:has(...)`.
+Activation : `data-section="perso|ecole|service|admin"` sur le conteneur de la page, lu par `.releve-site:has(...)`.
+L'accueil `/` (26/11/2026) est neutre : accent encre, aucune porte mise en avant ; chaque porte y garde sa couleur
+(pastille, filet, numéro) via `data-porte`. Styles : `styles/portes.css`.
 Un projet sans média reçoit un **cartouche** : bloc typographique (techno principale en gros, année, pile d'outils)
 hachuré à l'accent de la section, à la place d'une vignette vide.
 
