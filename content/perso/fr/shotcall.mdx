@@ -1,0 +1,79 @@
+---
+title: "Shotcall"
+description: "Outil de coaching Overwatch en trois espaces : la régie du coach, l'espace des joueurs et la vue du staff, reliés par des envois relus avant de partir"
+date: "2026-11-23"
+category: "perso"
+tags: ["TypeScript", "Next.js 16", "React 19", "Drizzle", "PostgreSQL", "Row Level Security", "Discord", "PWA", "Passkeys"]
+status: "actif"
+gallery: []
+techDetails: |
+  ## Architecture
+
+  Trois applications Next.js dans un monorepo pnpm, une seule base Postgres découpée en zones.
+
+  ```
+  Régie (coach seul) ──publier : copie relue, versionnée──▶ zone antenne (pub)
+     │                                                     ├─▶ Espace joueur (PWA)
+     └─ zone coulisse (coach) : notes, failles, plans      └─▶ Vue du staff
+                                                           └─▶ Salons Discord (webhooks)
+  Zone accès : comptes, sessions, passkeys, liens d'invitation · zone journal : qui a lu quoi, quand
+  ```
+
+  ## Un mur dans la base, pas seulement dans le code
+
+  Chaque espace se connecte avec son propre rôle Postgres. La coulisse du coach (notes privées, failles, plans) n'est lisible que par la régie ; joueurs et staff ne lisent que l'antenne, filtrée ligne par ligne (Row Level Security) sur leur structure, leur équipe et ce qui leur est adressé. Une erreur dans une page ne peut pas montrer à un joueur ce qui ne lui est pas destiné.
+
+  ## Publier = une copie
+
+  Rien n'est lu en direct dans la coulisse. Envoyer un retour, un devoir ou un plan crée une copie passée par une liste blanche de champs (schémas zod stricts), versionnée et retirable. Renvoyer après une retouche met à jour l'exemplaire du joueur au lieu d'en créer un second ; l'accusé de lecture dit qui a lu quelle version.
+
+  ## Choix techniques
+
+  - **Structures cloisonnées** : structure > équipes > membres, pour coacher plusieurs structures sans fuite de l'une à l'autre.
+  - **Comptes** : identifiant et mot de passe obligatoires, Face ID en second, invitation par lien, coupure immédiate, page « Tes données ».
+  - **Codex statique** : héros, maps, compos, mécaniques et glossaire en données versionnées, chaque fiche avec ses sources et sa date de vérification, relues à chaque saison sur les notes de patch.
+  - **Discord d'abord** : l'équipe vit sur Discord, Shotcall y poste annonces, planning et récaps par salon au lieu de lui imposer une nouvelle habitude.
+  - **Essayé à l'aveugle** : six profils simulés (coach, joueurs, recrue, manager, adjoint) sur ordinateur, iPhone et Android, puis chaque écran mesuré (défilement, commandes, densité) avant et après correction.
+  - **Couches** : Server Actions et routes courtes → services → repositories (Drizzle). Tests Vitest sur la base (rôles, filtrage, services) ; cinq décisions d'architecture écrites.
+
+  ## Stack
+
+  | Tech | Rôle |
+  |------|------|
+  | Next.js 16 / React 19 | Trois apps, Server Actions, PWA joueur |
+  | Drizzle + Postgres (Neon) | Zones, rôles, filtrage par ligne |
+  | zod | Liste blanche de ce qui est publié |
+  | Discord (webhooks) | Annonces, planning, récaps |
+  | WebAuthn | Connexion Face ID |
+  | Vitest | Tests de la base et des services |
+---
+
+# Shotcall
+
+L'outil de coaching que j'utilise pour une équipe Overwatch : je prépare chaque joueur dans ma régie, et chacun reçoit dans son espace ce qui le concerne, au moment où je l'envoie.
+
+## Contexte
+
+Projet perso démarré le 23/11/2026, quand j'ai commencé à coacher une équipe compétitive amateur (joueurs console, coach PC). D'abord une page unique, devenue en deux jours une vraie application en trois espaces, en ligne depuis le 25/11.
+
+## Fonctionnalités
+
+**La régie du coach** :
+- « Ce soir » : la faille n°1 de chaque joueur, son devoir et la phrase pour ouvrir la séance
+- Fiche joueur en onglets : axes, failles et points forts, à regarder, notes privées, séances
+- Séances et mode antenne projeté pendant la session
+- Envoi groupé avec aperçu dans l'ordre où le joueur le lira
+- Bibliothèque : Codex sourcé, plans pour les 31 maps, médiathèque, conseils, codes de parties personnalisées
+
+**L'espace joueur** :
+- Ta semaine, retours de séance, devoirs avec preuve (game, replay)
+- Journal de game en dix secondes, progrès et série de semaines tenues
+- Disponibilités de l'équipe
+
+**Le staff** :
+- Vue d'ensemble de l'effectif, assiduité, planning et annonces
+- Réglage par le coach de ce que le staff voit
+
+## Liens
+
+Repo privé, application réservée à l'équipe : pas de démo publique.

@@ -1,0 +1,79 @@
+---
+title: "Shotcall"
+description: "An Overwatch coaching tool in three spaces: the coach's control room, the players' space and the staff view, linked by sends reviewed before they go out"
+date: "2026-11-23"
+category: "perso"
+tags: ["TypeScript", "Next.js 16", "React 19", "Drizzle", "PostgreSQL", "Row Level Security", "Discord", "PWA", "Passkeys"]
+status: "actif"
+gallery: []
+techDetails: |
+  ## Architecture
+
+  Three Next.js apps in a pnpm monorepo, one Postgres database split into zones.
+
+  ```
+  Control room (coach only) ──publish: reviewed, versioned copy──▶ on-air zone (pub)
+     │                                                              ├─▶ Player space (PWA)
+     └─ backstage zone (coach): notes, weaknesses, plans            └─▶ Staff view
+                                                                    └─▶ Discord channels (webhooks)
+  Access zone: accounts, sessions, passkeys, invite links · log zone: who read what, and when
+  ```
+
+  ## A wall in the database, not only in the code
+
+  Each space connects with its own Postgres role. The coach's backstage (private notes, weaknesses, plans) is readable by the control room only; players and staff read the on-air zone alone, filtered row by row (Row Level Security) on their organisation, their team and what is addressed to them. A bug in a page cannot show a player something that was not meant for them.
+
+  ## Publishing = a copy
+
+  Nothing is read live from the backstage. Sending a review, an assignment or a plan creates a copy that goes through a field allow-list (strict zod schemas), versioned and withdrawable. Re-sending after an edit updates the player's copy instead of creating a second one; read receipts say who read which version.
+
+  ## Technical choices
+
+  - **Isolated organisations**: organisation > teams > members, to coach several organisations with no leak between them.
+  - **Accounts**: username and password required, Face ID second, invite links, instant revocation, a "Your data" page.
+  - **Static Codex**: heroes, maps, comps, mechanics and glossary as versioned data, each entry with its sources and verification date, re-checked every season against the patch notes.
+  - **Discord first**: the team lives on Discord, so Shotcall posts announcements, schedule and recaps per channel instead of forcing a new habit.
+  - **Blind-tested**: six simulated profiles (coach, players, newcomer, manager, assistant) on desktop, iPhone and Android, then every screen measured (scrolling, controls, density) before and after fixes.
+  - **Layers**: Server Actions and short routes → services → repositories (Drizzle). Vitest tests on the database (roles, filtering, services); five architecture decisions written down.
+
+  ## Stack
+
+  | Tech | Role |
+  |------|------|
+  | Next.js 16 / React 19 | Three apps, Server Actions, player PWA |
+  | Drizzle + Postgres (Neon) | Zones, roles, row-level filtering |
+  | zod | Allow-list of what gets published |
+  | Discord (webhooks) | Announcements, schedule, recaps |
+  | WebAuthn | Face ID sign-in |
+  | Vitest | Database and service tests |
+---
+
+# Shotcall
+
+The coaching tool I use for an Overwatch team: I prepare each player in my control room, and each of them gets what concerns them in their own space, the moment I send it.
+
+## Context
+
+Personal project started on 23/11/2026, when I began coaching an amateur competitive team (console players, PC coach). First a single page, it became a real three-space application in two days, live since 25/11.
+
+## Features
+
+**The coach's control room**:
+- "Tonight": each player's number one weakness, their assignment and the line to open the session
+- Tabbed player file: focus points, weaknesses and strengths, things to watch, private notes, sessions
+- Sessions, with an on-air mode projected during the session
+- Batch sending with a preview in the order the player will read it
+- Library: sourced Codex, plans for all 31 maps, media library, tips, custom game codes
+
+**The player space**:
+- Your week, session reviews, assignments with proof (game, replay)
+- Ten-second game log, progress and streak of weeks held
+- Team availability
+
+**The staff**:
+- Roster overview, attendance, schedule and announcements
+- The coach decides what the staff can see
+
+## Links
+
+Private repo, app reserved for the team: no public demo.

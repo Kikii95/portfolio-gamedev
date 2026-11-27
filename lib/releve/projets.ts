@@ -97,6 +97,15 @@ export const PROJETS: ProjetPerso[] = [
     piece: { type: 'image', src: '/medias/home-gateway/schema.webp', legende: 'Schéma : qui passe par la passerelle' },
   },
   {
+    titre: 'Shotcall',
+    detail: 'shotcall',
+    famille: 'app',
+    statut: 'service',
+    texte: "Mon outil de coach Overwatch : je prépare chaque joueur dans ma régie, chacun reçoit dans son espace ce qui le concerne.",
+    outils: ['Next.js', 'PostgreSQL', 'Drizzle', 'Discord'],
+    piece: video('shotcall', 'shotcall', "Ce soir, la fiche joueur, l'envoi, le Codex", 'vidéo · 0:22'),
+  },
+  {
     titre: 'Nightjar',
     detail: 'nightjar',
     famille: 'app',
