@@ -3,8 +3,8 @@ import createNextIntlPlugin from 'next-intl/plugin';
 
 const withNextIntl = createNextIntlPlugin('./i18n.ts');
 
-const ANCIENNE_ADRESSE = 'portfolio-gamedev.vercel.app';
-const ADRESSE = 'https://killian-abboud.vercel.app';
+const ANCIENNES_ADRESSES = ['portfolio-gamedev.vercel.app', 'killian-abboud.vercel.app', 'www.killian-abboud.fr'];
+const ADRESSE = 'https://killian-abboud.fr';
 const LANGUES = ['', '/:locale(fr|en)'];
 const ANCIENS_ATELIERS = ['', '/jeu', '/ecole'];
 
@@ -30,12 +30,12 @@ function anciennesPages() {
 const nextConfig: NextConfig = {
   async redirects() {
     return [
-      {
+      ...ANCIENNES_ADRESSES.map((hote) => ({
         source: '/:path*',
-        has: [{ type: 'host' as const, value: ANCIENNE_ADRESSE }],
+        has: [{ type: 'host' as const, value: hote }],
         destination: `${ADRESSE}/:path*`,
         permanent: true,
-      },
+      })),
       ...anciennesPages(),
     ];
   },

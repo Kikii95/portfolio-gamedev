@@ -3,7 +3,7 @@ import "./fonts.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://killian-abboud.vercel.app"),
+  metadataBase: new URL("https://killian-abboud.fr"),
   title: "Killian Abboud | Développement, accueil et service, Paris",
   description:
     "Bachelor développeur informatique (2026), plusieurs étés d'accueil en agence d'assurance et deux saisons de salle : parcours, projets et CV par métier.",
