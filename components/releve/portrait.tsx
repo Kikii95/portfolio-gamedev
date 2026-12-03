@@ -7,7 +7,7 @@ export function Portrait() {
   return (
     <Image
       className="portrait"
-      src="/images/portrait-400.webp"
+      src="/images/portrait.webp"
       alt={t('alt')}
       width={400}
       height={400}
