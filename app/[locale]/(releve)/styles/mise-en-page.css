@@ -35,6 +35,9 @@
 .releve-site .poste span:not(:last-child)::after { content: "·"; margin-left: 0.9rem; color: var(--marge); }
 .releve-site .hero-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 0.4rem; }
 .releve-site .hero-journal { width: 100%; }
+.releve-site .hero-entete { display: flex; align-items: center; gap: 0.9rem; }
+.releve-site .portrait { flex: none; inline-size: 4.5rem; block-size: 4.5rem; border-radius: 50%; object-fit: cover; border: 1px solid var(--filet); box-shadow: 0 0 0 0.25rem var(--papier); background: var(--papier-pli); }
+@media (min-width: 60em) { .releve-site .portrait { inline-size: 6rem; block-size: 6rem; } }
 @media (min-width: 60em) {
   .releve-site .hero { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); }
 }

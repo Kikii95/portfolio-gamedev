@@ -1,6 +1,7 @@
 import { useTranslations } from 'next-intl';
 import { LIENS } from '@/lib/releve/chemin';
 import { FicheDispo } from '../fiche-dispo';
+import { Portrait } from '../portrait';
 
 export function HeroAccueil() {
   const t = useTranslations('releve.accueil');
@@ -9,9 +10,12 @@ export function HeroAccueil() {
   return (
     <section className="hero hero-accueil">
       <div className="hero-texte">
-        <p className="statut mono">
-          <span className="voyant" aria-hidden="true" /> {t('statut')}
-        </p>
+        <div className="hero-entete">
+          <Portrait />
+          <p className="statut mono">
+            <span className="voyant" aria-hidden="true" /> {t('statut')}
+          </p>
+        </div>
         <h1>{t('titre')}</h1>
         <p className="poste">
           <strong>{t('poste')}</strong>

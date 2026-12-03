@@ -3,6 +3,7 @@ import { LIENS } from '@/lib/releve/chemin';
 import type { CvId } from '@/lib/releve/portes';
 import { FicheDispo } from '../fiche-dispo';
 import { LiensCv } from '../liens-cv';
+import { Portrait } from '../portrait';
 
 interface EnteteMetierProps {
   espace: string;
@@ -17,7 +18,10 @@ export function EnteteMetier({ espace, cvs }: EnteteMetierProps) {
   return (
     <header className="entete-metier">
       <div className="entete-metier-texte">
-        <p className="mono surtitre">{t('surtitre')}</p>
+        <div className="hero-entete">
+          <Portrait />
+          <p className="mono surtitre">{t('surtitre')}</p>
+        </div>
         <h1>{t('titre')}</h1>
         <p className="poste">
           <strong>{t('postes')}</strong>
