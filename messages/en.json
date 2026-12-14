@@ -148,7 +148,9 @@
     }
   },
   "releve": {
-    "portrait": { "alt": "Portrait of Killian Abboud, camel shirt, slight smile" },
+    "portrait": {
+      "alt": "Portrait of Killian Abboud, camel shirt, slight smile"
+    },
     "nav": {
       "realisations": "Work",
       "methode": "Method",
@@ -462,6 +464,11 @@
             "Process automation company for small businesses: client meetings, quotes, rollout, invoicing."
           ],
           [
+            "Since December 2026 · extra shifts",
+            "Junior waiter and runner, Hôtel Les Lumières (Versailles)",
+            "5-star Relais & Châteaux hotel: restaurant, banquets, breakfast and room service."
+          ],
+          [
             "2026",
             "Bachelor in software development",
             "Gaming Campus (G.Tech), Lyon."
@@ -498,10 +505,10 @@
     },
     "service": {
       "metaTitre": "Hospitality & service | Killian Abboud",
-      "metaDescription": "Bellhop, valet, front desk, floor or bar: several summers at an insurance agency front desk and two restaurant seasons, in Paris and the Paris region.",
+      "metaDescription": "Bellhop, valet, front desk, floor or bar: extra shifts in a 5-star Relais & Châteaux hotel in Versailles, two restaurant seasons and several summers at an agency front desk.",
       "surtitre": "Hotels · restaurants",
       "titre": "Welcome, guide, serve",
-      "chapo": "Several summers at the front desk and phones of an insurance agency, two seasons on the floor at Buffalo Grill: I am used to welcoming and serving guests, on quiet days and at rush hour. I want to join the team of a Paris hotel or restaurant.",
+      "chapo": "Working extra shifts since December 2026 at Les Lumières, a 5-star Relais & Châteaux hotel facing the Palace of Versailles, after two seasons on the floor at Buffalo Grill and several summers at an insurance agency front desk: I know the rush of a busy restaurant and the standards of a luxury house. I want to join the team of a Paris hotel or restaurant.",
       "postes": "Bellhop · valet · doorman · front desk · waiter · bar back",
       "contrat": "Permanent, fixed-term or temp",
       "chiffres": [
@@ -510,8 +517,8 @@
           "texte": "covers served alone in one service"
         },
         {
-          "chiffre": "2",
-          "texte": "restaurant seasons, 2023 and 2024"
+          "chiffre": "5★",
+          "texte": "Relais & Châteaux, extra shifts since December 2026"
         },
         {
           "chiffre": "2022-24",
@@ -524,6 +531,16 @@
       ],
       "experiencesTitre": "Experience",
       "experiences": [
+        [
+          "Since December 2026 · extra shifts",
+          "Junior waiter and runner",
+          "Hôtel Les Lumières, Relais & Châteaux 5★, Versailles (78)",
+          [
+            "Extra shifts across three services: restaurant, banquets and events, breakfast and room service.",
+            "Runner: sending dishes and linking kitchen and floor, at the pace of a 5-star hotel.",
+            "Junior waiter: setting up, clearing and resetting the room."
+          ]
+        ],
         [
           "2023 and 2024 · seasons",
           "Waiter",
@@ -577,7 +594,7 @@
         ],
         [
           "Goal",
-          "Learn the codes of luxury hospitality and the bar trade."
+          "Deepen the codes of luxury hospitality, already practised at Les Lumières, and learn the bar trade."
         ]
       ],
       "fiche": {

@@ -148,7 +148,9 @@
     }
   },
   "releve": {
-    "portrait": { "alt": "Portrait de Killian Abboud, chemise camel, sourire discret" },
+    "portrait": {
+      "alt": "Portrait de Killian Abboud, chemise camel, sourire discret"
+    },
     "nav": {
       "realisations": "Réalisations",
       "methode": "Méthode",
@@ -462,6 +464,11 @@
             "Société d'automatisation des process pour des TPE et PME : rendez-vous clients, devis, mise en service, facturation."
           ],
           [
+            "Depuis décembre 2026 · extras",
+            "Commis de salle et runner, Hôtel Les Lumières (Versailles)",
+            "Hôtel 5 étoiles Relais & Châteaux : restaurant, banquets, petit-déjeuner et room service."
+          ],
+          [
             "2026",
             "Bachelor Développeur informatique",
             "Gaming Campus (G.Tech), Lyon."
@@ -498,10 +505,10 @@
     },
     "service": {
       "metaTitre": "Accueil & service, hôtellerie et restauration | Killian Abboud",
-      "metaDescription": "Bagagiste, voiturier, accueil, salle ou bar : plusieurs étés d'accueil en agence d'assurance et deux saisons de salle, à Paris et en Île-de-France.",
+      "metaDescription": "Bagagiste, voiturier, accueil, salle ou bar : extras en salle dans un hôtel 5 étoiles Relais & Châteaux à Versailles, deux saisons de salle et plusieurs étés d'accueil en agence.",
       "surtitre": "Hôtellerie · restauration",
       "titre": "Accueillir, orienter, servir",
-      "chapo": "Plusieurs étés à l'accueil et au standard d'une agence d'assurance, deux saisons de salle chez Buffalo Grill : j'ai l'habitude d'accueillir et de servir des clients, au calme comme dans le rush. Je veux rejoindre l'équipe d'un hôtel ou d'un restaurant parisien.",
+      "chapo": "En extra depuis décembre 2026 aux Lumières, hôtel 5 étoiles Relais & Châteaux face au château de Versailles, après deux saisons de salle chez Buffalo Grill et plusieurs étés d'accueil en agence d'assurance : je connais le rush d'une brasserie et les standards d'une grande maison. Je veux rejoindre l'équipe d'un hôtel ou d'un restaurant parisien.",
       "postes": "Bagagiste · voiturier · chasseur · accueil · serveur · commis de bar",
       "contrat": "CDI, CDD ou intérim",
       "chiffres": [
@@ -510,8 +517,8 @@
           "texte": "couverts servis seul sur un service"
         },
         {
-          "chiffre": "2",
-          "texte": "saisons de salle, en 2023 et 2024"
+          "chiffre": "5★",
+          "texte": "Relais & Châteaux, en extra depuis décembre 2026"
         },
         {
           "chiffre": "2022-24",
@@ -524,6 +531,16 @@
       ],
       "experiencesTitre": "Expérience",
       "experiences": [
+        [
+          "Depuis décembre 2026 · extras",
+          "Commis de salle et runner",
+          "Hôtel Les Lumières, Relais & Châteaux 5★, Versailles (78)",
+          [
+            "Extras sur trois services : restaurant, banquets et événements, petit-déjeuner et room service.",
+            "Runner : envoi des plats et liaison entre la cuisine et la salle, au rythme d'un hôtel 5 étoiles.",
+            "Commis de salle : mise en place, débarrassage et remise en état de la salle."
+          ]
+        ],
         [
           "2023 et 2024 · saisons",
           "Serveur",
@@ -577,7 +594,7 @@
         ],
         [
           "Objectif",
-          "Apprendre les codes de l'hôtellerie de luxe et le métier du bar."
+          "Approfondir les codes de l'hôtellerie de luxe, déjà pratiqués aux Lumières, et apprendre le métier du bar."
         ]
       ],
       "fiche": {
